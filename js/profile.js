@@ -1,9 +1,8 @@
 // Your name, photo, links and menu. Shown on every page.
 const PROFILE = {
   name: "Claudia Offner",
-  role: "PhD researcher<br>University of Cambridge &<br>British Antarctic Survey",
-  // role: "PhD researcher<br><i class='fa-solid fa-building-columns'></i> University of Cambridge &<br><i class='fa-solid fa-snowflake'></i> British Antarctic Survey",  location: "Cambridge, UK",
-  // role: "PhD researcher<br><img class='inline-icon' src='assets/cam.png' alt=''> University of Cambridge &<br><img class='inline-icon' src='assets/bas.png' alt=''> British Antarctic Survey",
+  role: "PhD Researcher<br>University of Cambridge &<br>British Antarctic Survey",
+  location: "Cambridge, UK",
   photo: "assets/profile.jpg",
   links: [ // [icon, label, address]
     ["fa-solid fa-envelope", "Email", "mailto:offner.claudia@outlook.com"],

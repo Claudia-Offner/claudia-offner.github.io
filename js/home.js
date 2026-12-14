@@ -17,8 +17,8 @@ When I am not travelling, I enjoy reading, cooking and running.
 const TOPICS = [
   ["Climate change", "publications.html"],
   ["Extreme weather", "publications.html"],
+  ["Nutrition", "publications.html"],
   ["Public health", "publications.html"],
-  ["Healthcare demand", "publications.html"],
   ["GIS", "volunteering.html"],
   ["Disaster response", "volunteering.html"]
 ];
