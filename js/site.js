@@ -9,7 +9,7 @@
   const current = location.pathname.split('/').pop().replace('.html', '') || 'index';
   document.getElementById('profile').innerHTML = card;
   document.getElementById('page').innerHTML = marked.parse(PAGE);
-  document.getElementById('menu').innerHTML = `<a href="/">${PROFILE.name}</a>` +
+  document.getElementById('menu').innerHTML = `<a href="index.html">${PROFILE.name}</a>` +
     MENU.map(([label, url]) => `<a href="${url}"${url === current + '.html' ? ' aria-current="page"' : ''}>${label}</a>`).join('') +
     '<button type="button" id="burger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button><button type="button" id="theme"><i aria-hidden="true"></i></button>';
   if (typeof TOPICS !== 'undefined') document.getElementById('page').insertAdjacentHTML('beforeend',

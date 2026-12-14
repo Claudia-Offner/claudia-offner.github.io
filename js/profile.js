@@ -15,7 +15,7 @@ const PROFILE = {
 };
 
 const MENU = [ // [label, page]
-  ["About", "index.html"],
+  // ["About", "index.html"],
   ["Publications", "publications.html"],
   ["Volunteering", "volunteering.html"],
   ["Projects", "projects.html"],
