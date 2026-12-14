@@ -20,5 +20,5 @@ const MENU = [ // [label, page]
   ["Publications", "publications.html"],
   ["Volunteering", "volunteering.html"],
   ["Projects", "projects.html"],
-  ["CV", "CV.html"]
+  ["CV", "cv.html"]
 ];
